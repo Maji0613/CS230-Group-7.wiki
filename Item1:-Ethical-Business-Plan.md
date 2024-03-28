@@ -4,7 +4,7 @@
 Immersia is dedicated to revolutionizing storytelling through immersive cinematic experiences, envisioning a future where audiences step into virtual realms of limitless imagination. Our mission is to create a fully immersive, interactive, and ethical virtual reality platform that allows users to become active participants in the narratives of their favorite films. Upholding the highest standards of user privacy, content authenticity, and accessibility, Immersia aims to democratize access to transformative storytelling experiences while pushing the boundaries of technological innovation. Through relentless research, collaboration with visionary filmmakers, and a commitment to continuous improvement, we invite individuals from all walks of life to join us on this journey towards a future where storytelling transcends boundaries and ignites the imagination. Welcome to Immersia, where the adventure of a lifetime awaits.
 
 ## C. Strategy with Ethical Impacts AND Ethical Safeguards:
-### OKRs:
+### C.1 OKRs:
 * OKR 1: Ensure the privacy and data security of our users.
 Make sure all user data is fully secured and there are no reports of data theft or leaks.
 * OKR 2: Promote content authenticity and guard against misinformation.
