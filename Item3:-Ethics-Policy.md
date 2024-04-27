@@ -19,6 +19,8 @@ possible PTSD, bring up harmful or offensive subjects, and limit any graphic
 content that may not be suitable to certain users.
 
 # B. Board
+1. Gabe Newell
+
 Our first choice for leaders on our board is Gabe Newell. Gabe, a billionaire American
 businessman, is the president and co-founder of the company Valve. Valve is a game developer,
 publisher, and digital distribution company. Value is most famously known for its online video
@@ -28,6 +30,8 @@ an interactive movie has certain similarities to video games, since our consumer
 similar to a “player”, since they will be able to interact with the world inside the movie. As a
 forefather of a very large section of entertainment, we value Gabe’s experience, innovation, and
 commitment to consumer enjoyment.
+
+2. Satoru Iwata
 
 Our second choice is Satoru Iwata. Iwata was a Japanese businessman, video game
 programmer, video game designer, and producer. He was the CEO of Nintendo from 2002 to
@@ -39,6 +43,8 @@ the VR is irrelevant. Therefore, there is no better option than the man who led 
 successful gaming producer companies of today to its position. Furthermore, as someone who
 gave the utmost care to consumer experience, we believe Iwata would be excellent in terms of
 maintaining and pushing our company ethics.
+
+3. Mark Zuckerburg
 
 Another choice of yours is Mark Zuckerburg. Zuckerburg is the CEO of Meta, which is
 the parent company of Facebook. Meta is currently leading the way in VR as they are one of the
