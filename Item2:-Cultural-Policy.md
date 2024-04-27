@@ -8,8 +8,8 @@ Immersia's desired company culture is characterized by a strong passion for stor
 
 ## C.) Summary
 These four words define our company culture: 
-1.) Openness
-2.) Innovation
-3.) Excellence
-4.) Hands-on
+1. Openness
+2. Innovation
+3. Excellence
+4. Hands-on
 
