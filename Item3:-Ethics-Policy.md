@@ -1,19 +1,19 @@
 #  A. Core Items
-###  1.) Prioritize societal effects over company goals
+### Prioritize societal effects over company goals
 At Immersia, we recognize the effects that advancements in technology have
 made in the past. For instance, the invention of the internet and the rise in people
 who increasingly ignore the need for social interaction and the need to go outside
 and or off the internet. We plan to attempt to foresee any pitfalls and dangers that
 our products can have on society and will attempt to lower or eradicate these
 harmful side effects despite the benefits they may provide our company
-### 2.) Consumer mental and physical health
+### Consumer mental and physical health
 We recognize that virtual reality is a new and upcoming technology. As such, the
 long term and even short term health effects might not always be known or made
 aware to consumers. Therefore, we want to prioritize consumer health by
 rigorously testing our project before it reaches any consumers and to explore any
 possible concerns or shortcomings of our product. We’ll also be very vocal about
 any adverse health concerns.
-### 3.) Safe space
+### Safe space
 Within our immersive cinematic experiences we want to ensure not to trigger any
 possible PTSD, bring up harmful or offensive subjects, and limit any graphic
 content that may not be suitable to certain users.
