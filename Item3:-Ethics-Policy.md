@@ -50,4 +50,4 @@ Another choice of yours is Mark Zuckerburg. Zuckerburg is the CEO of Meta, which
 the parent company of Facebook. Meta is currently leading the way in VR as they are one of the
 largest sellers of virtual headsets. Similar to Valve, Gabe Newell’s company, Meta are also a VR
 app developer and own an online store which promotes and sells VR applications. We value
-Zuckerberg's unmatched experience and ambition when it comes to pursuing virtual reality.
+Zuckerberg's unmatched experience and ambition when it comes to pursuing virtual reality. By bringing Zuckerberg to contribute to Immersia's business plans, he will help with industry insight and trends, technology development, strategic partnerships, business model optimization, user engagement, and many more. These contributions from Mark Zuckerberg could be invaluable in strengthening Immersia.
